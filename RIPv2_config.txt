@@ -1,0 +1,25 @@
+#RIPv2
+
+#R3
+en
+conf t
+
+router rip
+version 2
+no auto-summary
+network 10.0.0.12
+
+end
+
+#R4:
+en
+conf t
+
+router rip
+version 2
+no auto-summary
+network 10.0.0.12
+network 192.168.40.0
+
+end
+

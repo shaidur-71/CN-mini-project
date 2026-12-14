@@ -1,0 +1,16 @@
+#sh ip route
+
+#R3: route redistribuion
+en
+conf t
+
+router rip
+redistribute ospf 1 metric 2
+
+
+router ospf 1
+redistribute rip subnets
+exit
+
+end
+
